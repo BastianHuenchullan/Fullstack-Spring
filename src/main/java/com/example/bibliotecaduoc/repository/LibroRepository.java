@@ -14,4 +14,22 @@ public class LibroRepository {
     public List<Libro> obtenerLibros() {
         return listaLibros;
     }
+
+    public Libro buscarPorId(int id) {
+        for (Libro libro : listaLibros) {
+            if (libro.getId() == id) {
+                return libro;
+            }
+        }
+        return null;
+    }
+
+    public Libro buscarPorIsbn(String isbn) {
+        for (Libro libro : listaLibros) {
+            if (libro.getIsbn().equals(isbn)) {
+                return libro;
+            }
+        }
+        return null;
+    }
 }
