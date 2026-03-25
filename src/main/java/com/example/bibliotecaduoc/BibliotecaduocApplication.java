@@ -8,6 +8,7 @@ public class BibliotecaduocApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(BibliotecaduocApplication.class, args);
+		//github.com/amaurelia/bibliotecaduoc
 	}
 
 }
